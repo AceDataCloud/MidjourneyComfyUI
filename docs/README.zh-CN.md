@@ -1,10 +1,16 @@
 # Ace Data Cloud 的 ComfyUI Midjourney 节点
 
-> **权限范围（2026-10-19）：** 线上Ace服务目录将Midjourney标为`private=true`。本指南维护已有权限工作流，不承诺新账户开通，也不是新公开服务上线。Registry包Active不代表你有服务权限；收费前确认原应用权限。本维护更新不申请新的公开推广发包。
+> **权限范围（2026-12-02）：** 线上 Ace 服务目录将 Midjourney 标为 `private=true`。本指南维护已有权限工作流，不承诺新账户开通，也不是新公开服务上线。Registry 包 Active 不代表你有服务权限；收费前确认原应用权限。
 
 为已有权限用户维护Midjourney工作流，按具体动作填写字段并查询同一任务。独立节点包调用云API，无需本地模型或显卡；收费前确认自己的权限、余额和当前价格。
 
 [English guide](../README.md)
+
+## 当前版本与安装来源
+
+本源码版本为 **0.1.2**，包含 Midjourney 产品图。安装前请在 [GitHub Releases](https://github.com/AceDataCloud/MidjourneyComfyUI/releases) 核对对应作者 ZIP。2026-12-02 的 Registry 默认 **0.1.1** 仍为 Flagged，**0.1.0** 为 Active；作者 ZIP 不代表 Registry 已批准新版。停止 ComfyUI，备份已有节点目录，将 ZIP 解压到 `ComfyUI/custom_nodes/midjourney/`，安装 `requirements.txt` 后重启。
+
+Registry ID 为 `midjourney`，发布者为 `acedatacloud`，包内使用 [Midjourney 产品图](../assets/logo-400.png)。
 
 ## 官方安装
 
