@@ -8,7 +8,7 @@
 
 ## 当前版本与安装来源
 
-本源码版本为 **0.1.2**，包含 Midjourney 产品图。安装前请在 [GitHub Releases](https://github.com/AceDataCloud/MidjourneyComfyUI/releases) 核对对应作者 ZIP。2026-12-02 的 Registry 默认 **0.1.1** 仍为 Flagged，**0.1.0** 为 Active；作者 ZIP 不代表 Registry 已批准新版。停止 ComfyUI，备份已有节点目录，将 ZIP 解压到 `ComfyUI/custom_nodes/midjourney/`，安装 `requirements.txt` 后重启。
+本源码版本为 **0.1.3**，包含 Midjourney 产品图。安装前请在 [GitHub Releases](https://github.com/AceDataCloud/MidjourneyComfyUI/releases) 核对对应作者 ZIP。2026-12-02 的 Registry 默认 **0.1.1** 仍为 Flagged，**0.1.0** 为 Active；作者 ZIP 不代表 Registry 已批准新版。停止 ComfyUI，备份已有节点目录，将 ZIP 解压到 `ComfyUI/custom_nodes/midjourney/`，安装 `requirements.txt` 后重启。
 
 Registry ID 为 `midjourney`，发布者为 `acedatacloud`，包内使用 [Midjourney 产品图](../assets/logo-400.png)。
 

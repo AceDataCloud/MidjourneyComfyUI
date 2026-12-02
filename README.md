@@ -8,7 +8,7 @@ Maintain an existing authorized Midjourney workflow using action-specific fields
 
 ## Current version and install source
 
-This source is **0.1.2** and includes the Midjourney product icon. Check [GitHub Releases](https://github.com/AceDataCloud/MidjourneyComfyUI/releases) for the corresponding author ZIP before installing it. As of 2026-12-02, the separate Registry default **0.1.1** is Flagged and **0.1.0** is Active; the newer author ZIP is not a Registry approval. Stop ComfyUI, back up an existing node directory, extract the ZIP into `ComfyUI/custom_nodes/midjourney/`, install its `requirements.txt`, and restart.
+This source is **0.1.3** and includes the Midjourney product icon. Check [GitHub Releases](https://github.com/AceDataCloud/MidjourneyComfyUI/releases) for the corresponding author ZIP before installing it. As of 2026-12-02, the separate Registry default **0.1.1** is Flagged and **0.1.0** is Active; the newer author ZIP is not a Registry approval. Stop ComfyUI, back up an existing node directory, extract the ZIP into `ComfyUI/custom_nodes/midjourney/`, install its `requirements.txt`, and restart.
 
 ## Install
 
