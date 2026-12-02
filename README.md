@@ -1,10 +1,14 @@
 # Midjourney for ComfyUI by Ace Data Cloud
 
-> **Access limitation (2026-10-19):** the live Ace service catalog marks this Midjourney service `private=true`. This guide maintains existing authorized workflows; it does not promise new-account access or announce a public service launch. Registry package Active does not establish service entitlement. Confirm your existing application permission before any paid action. No new public promotion/package release is requested by this maintenance update.
+> **Access limitation (2026-12-02):** the live Ace service catalog marks this Midjourney service `private=true`. This guide maintains existing authorized workflows; it does not promise new-account access or announce a public service launch. Registry package Active does not establish service entitlement. Confirm your existing application permission before any paid action.
 
 Maintain an existing authorized Midjourney workflow using action-specific fields and the same accepted task ID. This independent package calls a hosted API; no local model or GPU is needed. Check your access and [current service pricing](https://platform.acedata.cloud/models?utm_source=comfyui&utm_medium=referral&utm_campaign=evergreen&utm_content=midjourneycomfyui_readme_en_pricing) before any paid action.
 
 [简体中文](docs/README.zh-CN.md) · [Ace Data Cloud](https://platform.acedata.cloud?utm_source=comfyui&utm_medium=referral&utm_campaign=evergreen&utm_content=midjourneycomfyui_readme_en_home) · [Issues](https://github.com/AceDataCloud/MidjourneyComfyUI/issues)
+
+## Current version and install source
+
+This source is **0.1.2** and includes the Midjourney product icon. Check [GitHub Releases](https://github.com/AceDataCloud/MidjourneyComfyUI/releases) for the corresponding author ZIP before installing it. As of 2026-12-02, the separate Registry default **0.1.1** is Flagged and **0.1.0** is Active; the newer author ZIP is not a Registry approval. Stop ComfyUI, back up an existing node directory, extract the ZIP into `ComfyUI/custom_nodes/midjourney/`, install its `requirements.txt`, and restart.
 
 ## Install
 
@@ -85,4 +89,4 @@ python -m unittest discover -s tests -v
 python -m py_compile __init__.py client.py api_contracts.py nodes.py
 ```
 
-`pyproject.toml` declares short Registry ID `midjourney`, publisher `acedatacloud`, and a 400×400 proportional resize of the [canonical Ace logo](https://cdn.acedata.cloud/assets/logo.png).
+`pyproject.toml` declares short Registry ID `midjourney`, publisher `acedatacloud`, and the [Midjourney product icon](assets/logo-400.png).
